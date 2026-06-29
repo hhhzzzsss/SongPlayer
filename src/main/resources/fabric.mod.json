@@ -26,10 +26,10 @@
   ],
 
   "depends": {
-    "fabricloader": ">=0.18.0",
-    "fabric": "*",
-    "minecraft": "~1.21.9",
-    "java": ">=21"
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.1",
+    "java": ">=25"
   },
   "suggests": {
     "flamingo": "*"
