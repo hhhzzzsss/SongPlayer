@@ -16,15 +16,15 @@ public class Song {
 	public long loopPosition = 0; // Milliseconds into the song to start looping
 	public int loopCount = 0; // Number of times to loop
 	public int currentLoop = 0; // Number of loops so far
-	
+
 	public Song(String name) {
 		this.name = name;
 	}
-	
+
 	public Note get(int i) {
 		return notes.get(i);
 	}
-	
+
 	public void add(Note e) {
 		notes.add(e);
 		requiredNotes[e.noteId] = true;
